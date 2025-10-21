@@ -1,0 +1,31 @@
+/* App component styles */
+
+/* Ensure full height layout */
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+/* Global styles for the app */
+main {
+  min-height: calc(100vh - 120px); /* Account for footer height */
+}
+
+/* Link styles */
+a {
+  color: #2563eb;
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* Focus styles for accessibility */
+a:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
